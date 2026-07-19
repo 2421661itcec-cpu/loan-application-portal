@@ -1,10 +1,11 @@
 import {
-    createContext,
-    useContext,
-    useState,
-    useEffect,
-    ReactNode,
-  } from "react";
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+} from "react";
+
+import type { ReactNode } from "react";
   
   export type LoanType = "personal" | "home" | "business";
   export type EmploymentType = "salaried" | "selfEmployed";

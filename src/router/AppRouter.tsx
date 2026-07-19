@@ -16,7 +16,7 @@ import Success from "../pages/Success/Success";
 function AppRouter() {
   return (
     <BrowserRouter>
-      <MainLayout>
+      <Route element={<MainLayout />}>
 
         <div className="flex gap-8 items-start">
 
@@ -39,7 +39,7 @@ function AppRouter() {
 
         </div>
 
-      </MainLayout>
+        </Route>
     </BrowserRouter>
   );
 }

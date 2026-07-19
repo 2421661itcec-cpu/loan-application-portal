@@ -17,7 +17,7 @@ function SidebarStepper() {
         {loanSteps.map((step, index) => (
 
           <div
-            key={step.id}
+            key={step.number}
             className="flex items-center gap-4"
           >
 
@@ -28,7 +28,7 @@ function SidebarStepper() {
                   : "bg-gray-200 text-gray-700"
               }`}
             >
-              {step.id}
+              {step.number}
             </div>
 
             <div>
